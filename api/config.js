@@ -59,7 +59,8 @@ module.exports = async (req, res) => {
           backgroundFit: '100% 100%',
           cardDesign: 'smart card',
           hideDownloadTab: false,
-          hideFormTab: false
+          hideFormTab: false,
+          hideSearchTab: false
         });
         await config.save();
       }
@@ -82,7 +83,8 @@ module.exports = async (req, res) => {
           backgroundFit: data.backgroundFit ?? '100% 100%',
           cardDesign: data.cardDesign ?? 'smart card',
           hideDownloadTab: data.hideDownloadTab ?? false,
-          hideFormTab: data.hideFormTab ?? false
+          hideFormTab: data.hideFormTab ?? false,
+          hideSearchTab: data.hideSearchTab ?? false
         },
         { new: true, upsert: true }
       );
